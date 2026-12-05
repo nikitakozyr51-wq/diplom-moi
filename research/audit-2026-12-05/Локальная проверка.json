@@ -1,0 +1,11 @@
+{
+  "qwen3:8b": {
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:11434/api/generate"
+  },
+  "runtime": {
+    "version": "0.32.7"
+  },
+  "qwen2.5:14b-instruct": {
+    "error": "llama-server process has terminated: exit status 1"
+  }
+}
